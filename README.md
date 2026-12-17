@@ -16,6 +16,7 @@ Learning journey, dimulai dari fondasi Linux dan Git. Setiap catatan ditulis set
 | [0.2.2](0.2.2-github-ssh-push.md) | GitHub, kunci SSH, dan push |
 | [0.2.3](0.2.3-branch-merge.md) | Branch, merge, dan konflik |
 | [0.2.4](0.2.4-memulihkan-kesalahan.md) | Memulihkan kesalahan: restore, reset, revert, reflog |
+| [0.2.5](0.2.5-gitignore-pr-rebase.md) | .gitignore, pull request, dan rebase |
 
 ## Cara catatan ini dibuat
 
